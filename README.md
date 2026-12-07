@@ -141,12 +141,7 @@
       <p>
         I value professionalism, continuous learning, attention to detail,
         and personal growth.
-      </p>
-      <p class="highlight">
-        Open to Suitable Opportunities
-      </p>
-    </section>
-
+  
     <section>
       <h2>Education</h2>
       <ul>
