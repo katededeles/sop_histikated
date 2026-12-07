@@ -5,74 +5,93 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Kate Dedeles | Experienced Professional</title>
+  <title>Who Is Kate Dedeles? | Professional Profile</title>
 
-  <meta name="description" content="Official professional profile of Kate Dedeles, an experienced professional from the Philippines.">
+  <meta name="description" content="Learn about Kate Dedeles, a Filipino accounting professional working at Henann Group of Resorts, with an educational background from Northern Iloilo State University.">
+
   <meta name="author" content="Kate Dedeles">
   <meta name="robots" content="index, follow">
 
   <link rel="canonical" href="https://katededeles.github.io/sop_histikated/">
 
-  <meta property="og:title" content="Kate Dedeles | Experienced Professional">
-  <meta property="og:description" content="Learn more about Kate Dedeles, her education, experience, and professional background.">
   <meta property="og:type" content="profile">
-  <meta property="og:image" content="https://katededeles.github.io/sop_histikated/FORMAL.png">
+  <meta property="og:title" content="Who Is Kate Dedeles?">
+  <meta property="og:description" content="The professional profile and biography of Kate Dedeles.">
   <meta property="og:url" content="https://katededeles.github.io/sop_histikated/">
+  <meta property="og:image" content="https://github.com/katededeles.png">
+
+  <meta name="theme-color" content="#172554">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Kate Dedeles",
-    "image": "https://katededeles.github.io/sop_histikated/FORMAL.png",
-    "jobTitle": "Accountant",
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "Northern Iloilo State University"
-    },
-    "url": "https://katededeles.github.io/sop_histikated/"
+    "@type": "ProfilePage",
+    "name": "Who Is Kate Dedeles?",
+    "url": "https://katededeles.github.io/sop_histikated/",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://katededeles.github.io/sop_histikated/#kate-dedeles",
+      "name": "Kate Dedeles",
+      "url": "https://katededeles.github.io/sop_histikated/",
+      "image": "https://github.com/katededeles.png",
+      "description": "Kate Dedeles is a Filipino accounting professional with experience in accounting operations, financial reporting, cash reconciliation, and inventory management.",
+      "nationality": {
+        "@type": "Country",
+        "name": "Philippines"
+      },
+      "jobTitle": "Accountant",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Henann Group of Resorts"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Northern Iloilo State University"
+      },
+      "sameAs": [
+        "https://github.com/katededeles"
+      ]
+    }
   }
   </script>
 
   <style>
     * {
+      box-sizing: border-box;
       margin: 0;
       padding: 0;
-      box-sizing: border-box;
     }
 
     body {
       font-family: Arial, sans-serif;
-      background: #f5f6f8;
-      color: #252525;
-      line-height: 1.7;
+      background: #f4f6fb;
+      color: #263247;
+      line-height: 1.8;
     }
 
     header {
-      background: #111827;
+      background: #172554;
       color: white;
       text-align: center;
-      padding: 55px 20px;
+      padding: 65px 20px;
     }
 
-    .profile-photo {
-      width: 180px;
-      height: 180px;
-      object-fit: cover;
-      object-position: center 25%;
+    header img {
+      width: 125px;
+      height: 125px;
       border-radius: 50%;
-      border: 5px solid white;
-      margin-bottom: 20px;
+      border: 4px solid white;
+      object-fit: cover;
+      margin-bottom: 15px;
     }
 
     header h1 {
       font-size: 34px;
-      letter-spacing: 1px;
+      margin-bottom: 8px;
     }
 
     header p {
-      color: #d1d5db;
-      margin-top: 8px;
+      color: #dbeafe;
     }
 
     main {
@@ -86,31 +105,39 @@
       padding: 28px;
       margin-bottom: 22px;
       border-radius: 12px;
-      box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+      box-shadow: 0 3px 15px rgba(0,0,0,0.05);
     }
 
     h2 {
       color: #172554;
       margin-bottom: 15px;
-      border-bottom: 2px solid #e5e7eb;
-      padding-bottom: 8px;
     }
 
     ul {
       padding-left: 22px;
     }
 
-    .highlight {
-      color: #2563eb;
-      font-weight: bold;
+    a {
+      color: #1d4ed8;
+      text-decoration: none;
     }
 
     footer {
       text-align: center;
       padding: 25px;
-      background: #111827;
+      background: #172554;
       color: white;
       font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 27px;
+      }
+
+      section {
+        padding: 21px;
+      }
     }
   </style>
 </head>
@@ -118,67 +145,99 @@
 <body>
 
   <header>
-    <img
-      src="FORMAL.png"
-      alt="Kate Dedeles - Professional Profile Photo"
-      class="profile-photo"
-    >
+    <img src="https://github.com/katededeles.png"
+         alt="Kate Dedeles professional profile photo">
 
     <h1>Kate Dedeles</h1>
-    <p>Experienced Professional | Accountant</p>
-    <p>Philippines</p>
+    <p>Accountant | Accounting Professional | Philippines</p>
   </header>
 
   <main>
 
     <section>
-      <h2>About Me</h2>
+      <h2>Who Is Kate Dedeles?</h2>
+
       <p>
-        I am Kate Dedeles, an experienced professional with a background
-        in accounting, administrative operations, customer service,
-        and business management.
+        Kate Dedeles is a Filipino accounting professional
+        currently working as an Accountant at Henann Group
+        of Resorts. She has experience in accounting operations,
+        financial documentation, cash reconciliation,
+        bookkeeping, financial reporting, and inventory management.
       </p>
+
       <p>
-        I value professionalism, continuous learning, attention to detail,
-        and personal growth.
-  
-    <section>
-      <h2>Education</h2>
-      <ul>
-        <li>ABM Graduate – 2018</li>
-        <li>Northern Iloilo State University – Graduate, 2022</li>
-      </ul>
+        Her professional background combines accounting,
+        administrative responsibilities, and customer service
+        experience. She is committed to accuracy, organization,
+        and continuous professional development.
+      </p>
     </section>
 
     <section>
       <h2>Professional Experience</h2>
 
-      <h3>Henann Group of Resorts</h3>
-      <p><strong>Accountant | February 2024 – Present</strong></p>
+      <h3>Accountant — Henann Group of Resorts</h3>
+      <p>February 2024 – Present</p>
+
       <ul>
-        <li>Daily sales monitoring and cash reconciliation</li>
-        <li>Financial reporting and bookkeeping</li>
-        <li>Inventory monitoring and documentation</li>
+        <li>Daily sales monitoring and reporting</li>
+        <li>Cash reconciliation and financial documentation</li>
+        <li>Bookkeeping and financial report preparation</li>
+        <li>Monthly inventory monitoring</li>
         <li>Billing and account reconciliation</li>
+        <li>Encoding and administrative support</li>
       </ul>
     </section>
 
     <section>
-      <h2>Skills</h2>
+      <h2>Educational Background</h2>
+
+      <p><strong>Senior High School:</strong> ABM Strand, 2018</p>
+
+      <p>
+        <strong>College:</strong>
+        Northern Iloilo State University, Graduate in 2022
+      </p>
+    </section>
+
+    <section>
+      <h2>Skills and Professional Competencies</h2>
+
       <ul>
+        <li>Accounting Operations</li>
+        <li>Bookkeeping</li>
+        <li>Cash Reconciliation</li>
+        <li>Financial Reporting</li>
+        <li>Inventory Management</li>
         <li>Microsoft Excel and Word</li>
         <li>Google Sheets</li>
-        <li>Bookkeeping and Financial Reporting</li>
-        <li>Cash Reconciliation</li>
-        <li>Inventory Management</li>
         <li>Administrative Support</li>
       </ul>
+    </section>
+
+    <section>
+      <h2>About This Website</h2>
+
+      <p>
+        This website serves as the professional biography
+        and online profile of Kate Dedeles. It provides
+        information about her educational background,
+        professional experience, and skills.
+      </p>
+
+      <p>
+        GitHub:
+        <a href="https://github.com/katededeles">
+          github.com/katededeles
+        </a>
+      </p>
     </section>
 
   </main>
 
   <footer>
-    © 2026 Kate Dedeles. All Rights Reserved.
+    <p>© 2026 Kate Dedeles. All Rights Reserved.</p>
+    <p>Professional Biography | Philippines</p>
   </footer>
 
 </body>
