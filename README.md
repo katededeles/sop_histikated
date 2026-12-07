@@ -134,9 +134,6 @@ footer {
 
 <section id="education">
   <h2>Education</h2>
-  <div class="item">
-    <h3>Bachelor of Science in Business Administration</h3>
-    <p>Major in Marketing Management</p>
     <small>Northern Iloilo State University | Graduated 2022</small>
   </div>
   <div class="item">
@@ -159,12 +156,7 @@ footer {
     <span>Customer Service</span>
     <span>Administrative Support</span>
   </div>
-</section>
 
-<section id="contact">
-  <h2>Professional Profile</h2>
-  <p>Open to suitable professional opportunities.</p>
-</section>
 
 </main>
 
